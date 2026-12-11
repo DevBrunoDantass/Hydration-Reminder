@@ -2,8 +2,6 @@
 
 Aplicativo desktop leve e minimalista desenvolvido em **Python** para lembrar você de beber água ao longo do dia, rodando em segundo plano na bandeja do sistema (System Tray).
 
-![Preview do Hydration Reminder](assets/preview.png)
-
 ## ✨ Funcionalidades
 
 - **Lembretes periódicos configuráveis:** escolha intervalos de `1`, `15`, `30`, `45`, `60` ou `90` minutos.
